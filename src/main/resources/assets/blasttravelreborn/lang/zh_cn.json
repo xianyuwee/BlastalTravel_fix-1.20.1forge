@@ -1,0 +1,10 @@
+{
+  "container.blasttravelreborn.cannon_container_menu": "大炮",
+  "item.blasttravelreborn.cannon": "大炮",
+  "entity.blasttravelreborn.cannon": "大炮实体",
+
+  "death.attack.blasttravelreborn.cannon": "%s被飞行的%s击倒了",
+  "dialog.blasttravelreborn.full_cannon": "大炮已装满！",
+  "dialog.blasttravelreborn.no_gunpowder": "大炮没有火药了！",
+  "mount.blasttravelreborn.cannon.onboard": "按%s离开，或按%s发射"
+}

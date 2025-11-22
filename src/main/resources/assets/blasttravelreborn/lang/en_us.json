@@ -1,0 +1,10 @@
+{
+    "container.blasttravelreborn.cannon_container_menu": "Cannon",
+    "item.blasttravelreborn.cannon": "Cannon",
+    "entity.blasttravelreborn.cannon": "Cannon",
+
+    "death.attack.blasttravelreborn.cannon": "%s was knocked out by a flying %s",
+    "dialog.blasttravelreborn.full_cannon": "Cannon is full!",
+    "dialog.blasttravelreborn.no_gunpowder": "Cannon has no gunpowder!",
+    "mount.blasttravelreborn.cannon.onboard": "Press %s to Exit, or %s to Fire"
+}
